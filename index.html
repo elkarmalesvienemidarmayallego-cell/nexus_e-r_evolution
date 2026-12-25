@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KemProMed Nexus — Urgencias y FRAP en un solo flujo</title>
+<meta name="description" content="Nexus conecta atención prehospitalaria, urgencias y referencia en una sola terminal clínica. Piloto de 30 días para clínicas y hospitales de San Luis Río Colorado y Mexicali.">
+<style>
+:root{--bg:#070b1d;--panel:#0e1533;--line:#26336b;--txt:#f2f5ff;--mut:#aab6e8;--blue:#2f7bff;--violet:#8b5cf6;--cyan:#22d3ee;--green:#34d399}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#2b1a63 0,transparent 60%),radial-gradient(800px 500px at 0 0,#0a2a66 0,transparent 55%),var(--bg);color:var(--txt)}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{font-weight:800;letter-spacing:.04em}.logo span{background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--mut);font-size:14px}
+.hero{padding:64px 0 40px;text-align:center}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.05;margin:0 0 18px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--cyan),var(--blue),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:clamp(17px,2.4vw,21px);max-width:720px;margin:0 auto 30px;line-height:1.5}
+.cta{display:inline-block;background:linear-gradient(90deg,var(--blue),var(--violet));color:#fff;text-decoration:none;font-weight:700;padding:16px 30px;border-radius:14px;font-size:18px}
+.cta2{display:inline-block;margin-left:10px;color:var(--txt);text-decoration:none;border:1px solid var(--line);padding:15px 24px;border-radius:14px;font-weight:600}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:48px 0}
+.card{background:linear-gradient(180deg,#121b42,#0c1230);border:1px solid var(--line);border-radius:20px;padding:26px}
+.card .n{font-size:13px;letter-spacing:.18em;color:var(--cyan);font-weight:700}
+.card h3{margin:10px 0 8px;font-size:22px}.card p{color:var(--mut);line-height:1.55;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:16px 0 48px}
+.grid .card{padding:22px}.grid h3{font-size:18px}
+h2{font-size:clamp(26px,4vw,38px);text-align:center;margin:56px 0 10px}
+.lead{text-align:center;color:var(--mut);max-width:680px;margin:0 auto 28px;line-height:1.55}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.price .amount{font-size:36px;font-weight:800;margin:8px 0}.price small{color:var(--mut)}
+ul{color:var(--mut);line-height:1.9;padding-left:20px}
+.note{border:1px solid var(--line);border-radius:16px;padding:18px 22px;color:var(--mut);line-height:1.6;margin-top:28px}
+footer{text-align:center;color:var(--mut);margin-top:56px;line-height:1.7;font-size:14px}
+.hero-video{display:block;width:min(880px,100%);margin:36px auto 8px;border-radius:20px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+@media(max-width:720px){.flow{grid-template-columns:1fr}.cta2{margin:12px 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="logo">KEMPRO<span>MED</span> · NEXUS</div><div class="pill">San Luis Río Colorado · Mexicali</div></nav>
+
+<section class="hero">
+<h1>El paciente correcto.<br>En el orden correcto.<br><em>Con su expediente listo.</em></h1>
+<p class="sub">Nexus conecta la atención prehospitalaria, urgencias y la referencia en una sola terminal clínica. Sin papeles sueltos, sin capturar dos veces.</p>
+<a class="cta" href="https://wa.me/526531552063?text=Hola%2C%20quiero%20una%20demo%20de%20KemProMed%20Nexus%20para%20mi%20cl%C3%ADnica">Pedir demo por WhatsApp</a>
+<a class="cta2" href="https://kempromed-nexus.onrender.com" target="_blank" rel="noopener">Abrir la app Nexus</a>
+<a class="cta2" href="#piloto">Ver el piloto</a>
+<video class="hero-video" autoplay muted loop playsinline controls preload="metadata" aria-label="Video demostrativo de KemProMed Nexus: triaje por colores y flujo de urgencias">
+<source src="nexus-demo.mp4" type="video/mp4">
+Tu navegador no puede reproducir el video demostrativo.
+</video>
+</section>
+
+<section class="flow">
+<div class="card"><div class="n">01 · PREHOSPITALARIO</div><h3>FRAP desde la ambulancia</h3><p>Cronología, Glasgow, hallazgos y traslado quedan registrados antes de llegar.</p></div>
+<div class="card"><div class="n">02 · URGENCIAS</div><h3>Triaje que prioriza</h3><p>NEWS2 y qSOFA con signos vitales, nota inicial y monitor con alertas de deterioro.</p></div>
+<div class="card"><div class="n">03 · CONTINUIDAD</div><h3>Referencia sin perder nada</h3><p>Referencia y contrarreferencia con diagnóstico, cruce CIE-10 y bitácora auditable.</p></div>
+</section>
+
+<h2>Todo el flujo, una terminal</h2>
+<p class="lead">Funciones vivas hoy, pensadas para clínicas con urgencias y hospitales que reciben referencias.</p>
+<section class="grid">
+<div class="card"><h3>🩺 Triaje NEWS2 / qSOFA</h3><p>Priorización por colores con tiempos objetivo.</p></div>
+<div class="card"><h3>🚑 FRAP completo</h3><p>Tripulación, cronología y trauma score.</p></div>
+<div class="card"><h3>🗂️ Expediente y CIE-10</h3><p>Nota, antecedentes y concordancia diagnóstica.</p></div>
+<div class="card"><h3>📈 Monitor y alertas</h3><p>Semáforo clínico y avisos de deterioro.</p></div>
+<div class="card"><h3>🔁 Referencia</h3><p>Destino, motivo y documentos anexos.</p></div>
+<div class="card"><h3>🔒 Auditoría y offline</h3><p>Bitácora de eventos y sincronización al volver la red.</p></div>
+</section>
+<p class="lead">Herramienta alineada a NOM-004, NOM-024 y NOM-034. Nexus apoya la priorización y el registro; no sustituye el juicio clínico.</p>
+
+<h2 id="piloto">Empieza con un piloto, no con un salto</h2>
+<p class="lead">Un flujo, una sede, 30 días, con criterio de éxito acordado antes de arrancar.</p>
+<section class="price">
+<div class="card"><div class="n">PILOTO FUNDADOR · 30 DÍAS</div><div class="amount">$5,000 <small>MXN único</small></div>
+<ul><li>Flujo FRAP → urgencias → referencia</li><li>Configuración y capacitación por rol</li><li>Acreditable a la implementación si continúas</li></ul></div>
+<div class="card"><div class="n">NEXUS CLÍNICA · 1 SEDE</div><div class="amount">$4,900 <small>MXN / mes</small></div>
+<ul><li>Todas las funciones, sin cobro por paciente</li><li>Actualizaciones y soporte incluidos</li><li>Implementación única $15,000</li></ul></div>
+<div class="card"><div class="n">NEXUS HOSPITAL / RED</div><div class="amount">$9,900 <small>MXN / mes base</small></div>
+<ul><li>Varias sedes o red de ambulancias</li><li>Sede adicional $2,900 / mes</li><li>Implementación única $35,000</li></ul></div>
+</section>
+<p class="lead" style="margin-top:18px">Precios más IVA. Sin permanencia forzosa tras el piloto; tus datos se exportan completos si decides salir.</p>
+
+<div class="note"><strong style="color:var(--txt)">Nosotros:</strong> plataforma, configuración, capacitación, actualizaciones y soporte con folio por caso.
+<strong style="color:var(--txt)">Tu clínica:</strong> personal, equipos, datos y decisiones clínicas, con un superusuario por sede que filtra dudas.
+Así un solo canal de contacto atiende varias sedes sin saturarse.</div>
+
+<section class="hero" style="padding-bottom:0">
+<h2>¿Lo vemos funcionando en tu operación?</h2>
+<p class="sub">Demo breve, con datos de ejemplo, sobre el flujo real de urgencias de tu sede.</p>
+<a class="cta" href="https://wa.me/526531552063?text=Hola%2C%20quiero%20una%20demo%20de%20KemProMed%20Nexus%20para%20mi%20cl%C3%ADnica">Pedir demo por WhatsApp</a>
+</section>
+
+<footer>KemProMed Nexus · Salud Digital<br>San Luis Río Colorado, Sonora · WhatsApp +52 653 155 2063</footer>
+</div>
+</body>
+</html>
